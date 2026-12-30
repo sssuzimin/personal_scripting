@@ -18,6 +18,9 @@
 
 - Worker 名称：`pdd-team-code`
 - 入口：`cloudflare-worker/worker.js`
-- 构建命令：`npx wrangler@4 deploy`
+- Cloudflare Workers Builds 已连接本仓库的 `main` 分支。
+- 根目录：`pdd-team-code`
+- 构建命令：`node --check cloudflare-worker/worker.js`
+- 部署命令：`npx wrangler@4 deploy`
 - 访问口令保存在 Cloudflare Secret `ACCESS_TOKEN`，不写入仓库。
 - 云端 Scripting 的访问口令保存在设备 Keychain，首次打开脚本时输入一次。

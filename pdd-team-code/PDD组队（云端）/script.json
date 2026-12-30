@@ -1,0 +1,12 @@
+{
+  "name": "PDD组队（云端）",
+  "icon": "cart.fill",
+  "color": "rgba(232, 84, 60, 1)",
+  "version": "2.2.0",
+  "description": "通过 Cloudflare Worker 接口提交拼多多组队码；位数在 api.ts 的 CODE_LENGTH 中配置，支持快捷指令与 Siri 调用。",
+  "intentInputTypes": ["texts"],
+  "remoteResource": {
+    "autoUpdateInterval": 3600,
+    "url": "https://github.com/sssuzimin/personal_scripting/tree/main/pdd-team-code/PDD组队（云端）"
+  }
+}

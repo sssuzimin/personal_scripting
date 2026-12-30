@@ -1,12 +1,46 @@
 {
-  "name": "PDD组队（云端）",
-  "icon": "cart.fill",
-  "color": "rgba(232, 84, 60, 1)",
-  "version": "2.2.0",
-  "description": "通过 Cloudflare Worker 接口提交拼多多组队码；位数在 api.ts 的 CODE_LENGTH 中配置，支持快捷指令与 Siri 调用。",
-  "intentInputTypes": ["texts"],
-  "remoteResource": {
-    "autoUpdateInterval": 3600,
-    "url": "https://github.com/sssuzimin/personal_scripting/tree/main/pdd-team-code/PDD组队（云端）"
-  }
+  "intentInputTypes" : [
+    "texts"
+  ],
+  "description" : "通过 Cloudflare Worker 接口提交拼多多组队码；位数在 api.ts 的 CODE_LENGTH 中配置，支持快捷指令与 Siri 调用。",
+  "localizedNames" : {
+    "fr" : "",
+    "ru" : "",
+    "ja" : "",
+    "pt" : "",
+    "de" : "",
+    "it" : "",
+    "en" : "",
+    "es" : "",
+    "zh" : ""
+  },
+  "remoteResource" : {
+    "autoUpdateInterval" : 1800,
+    "hash" : "D3D5DD5B-9938-41DE-A390-49984EB49A69",
+    "url" : "https:\/\/github.com\/sssuzimin\/personal_scripting\/tree\/main\/pdd-team-code\/PDD组队（云端）"
+  },
+  "version" : "2.2.0",
+  "color" : "rgba(232, 84, 60, 1)",
+  "iconImage" : null,
+  "contributors" : [
+
+  ],
+  "author" : null,
+  "permissions" : null,
+  "remoteDefinitionId" : null,
+  "entry" : "index.tsx",
+  "localizedDescriptions" : {
+    "fr" : "",
+    "ru" : "",
+    "ja" : "",
+    "pt" : "",
+    "de" : "",
+    "it" : "",
+    "en" : "",
+    "es" : "",
+    "zh" : ""
+  },
+  "runInApp" : false,
+  "icon" : "cart.fill",
+  "name" : "PDD组队（云端）"
 }

@@ -6,6 +6,8 @@
 
 - 本机：`https://github.com/sssuzimin/personal_scripting/tree/main/pdd-team-code/PDD组队（本地）`
 - 云端：`https://github.com/sssuzimin/personal_scripting/tree/main/pdd-team-code/PDD组队（云端）`
+- 两个 `script.json` 的 `remoteResource.hash` 由 Scripting App 生成并用于本机绑定，修改脚本时保留该字段，不要手工改写。
+- Scripting 的自动检查周期当前为 1800 秒（30 分钟）；也可在 App 的“远程脚本更新”页手动“立即更新”。
 
 ## 站点配置
 

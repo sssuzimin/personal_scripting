@@ -1,12 +1,46 @@
 {
-  "name": "PDD组队（本地）",
-  "icon": "cart.fill",
-  "color": "rgba(232, 84, 60, 1)",
-  "version": "1.2.0",
-  "description": "拼多多快捷组队三站点提交：支持快捷指令 / 共享表单传入组队码，自动按位切分并多站点备份提交；站点配置与云端 Worker 共用。",
-  "intentInputTypes": ["texts"],
-  "remoteResource": {
-    "autoUpdateInterval": 3600,
-    "url": "https://github.com/sssuzimin/personal_scripting/tree/main/pdd-team-code/PDD组队（本地）"
-  }
+  "runInApp" : false,
+  "localizedDescriptions" : {
+    "fr" : "",
+    "ru" : "",
+    "ja" : "",
+    "pt" : "",
+    "de" : "",
+    "it" : "",
+    "en" : "",
+    "es" : "",
+    "zh" : ""
+  },
+  "version" : "1.2.0",
+  "name" : "PDD组队（本地）",
+  "intentInputTypes" : [
+    "texts"
+  ],
+  "permissions" : null,
+  "entry" : "index.tsx",
+  "color" : "rgba(232, 84, 60, 1)",
+  "localizedNames" : {
+    "fr" : "",
+    "ru" : "",
+    "ja" : "",
+    "pt" : "",
+    "de" : "",
+    "it" : "",
+    "en" : "",
+    "es" : "",
+    "zh" : ""
+  },
+  "remoteDefinitionId" : null,
+  "author" : null,
+  "remoteResource" : {
+    "autoUpdateInterval" : 1800,
+    "url" : "https:\/\/github.com\/sssuzimin\/personal_scripting\/tree\/main\/pdd-team-code\/PDD组队（本地）",
+    "hash" : "BC900C1A-5866-40FC-8384-CFAF695D7B56"
+  },
+  "contributors" : [
+
+  ],
+  "icon" : "cart.fill",
+  "description" : "拼多多快捷组队三站点提交：支持快捷指令 \/ 共享表单传入组队码，自动按位切分并多站点备份提交；站点配置与云端 Worker 共用。",
+  "iconImage" : null
 }
